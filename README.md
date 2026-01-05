@@ -1,4 +1,20 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+News Aggregator
+
+A modern, colorful news aggregator application built with Next.js that fetches and displays news from multiple RSS sources including The Verge and Times of India. The application features language and region selection, category filtering, and a responsive UI with dark/light mode support.
+
+## Features
+
+- **Multi-source RSS feeds**: Aggregates news from various sources including The Verge, Times of India, BBC, CNN, and more
+- **Language Selection**: Choose news in English, Spanish, French, German, Japanese, or Chinese
+- **Region Selection**: Filter news by region (US, UK, India, Canada, Australia, Germany, France, Japan, Brazil, China, Italy, Mexico, South Africa, South Korea, Russia, Singapore, Netherlands, Sweden, Norway, Denmark)
+- **Category Filtering**: Browse news by category (Business, Entertainment, Technology, Sports, Health, Science, General)
+- **Search Functionality**: Search through news articles by keywords
+- **Responsive Design**: Works on mobile, tablet, and desktop devices
+- **Dark/Light Mode**: Toggle between color themes
+- **Dynamic Google News Source**: Generates news feeds on-the-fly for almost any Region + Language combination.
+- **Source Logo Fallback**: Automatically fetches official source logos to ensure every article has a high-quality image.
+- **Image Proxy**: Securely loads and displays article images
+- **Prioritized Sources**: Enhanced support for The Verge and Times of India content
 
 ## Getting Started
 
